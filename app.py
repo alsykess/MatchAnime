@@ -278,5 +278,6 @@ st.divider()
 
 st.caption(
     "MatchAnime | Python • SQLite • Kitsu API • Streamlit"
+    st.markdown("Acesse o [GitHub](https://github.com/alsykess)")
 )
 st.markdown("Acesse o [GitHub](https://github.com/alsykess)")
