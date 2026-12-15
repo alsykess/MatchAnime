@@ -42,6 +42,10 @@ O MatchAnime recomenda animes com base nas preferências do usuário por meio de
 
 Aplicação hospedada no Streamlit Community Cloud.
 https://matchanime.streamlit.app
+<img width="1911" height="907" alt="image" src="https://github.com/user-attachments/assets/88b256ae-2cb9-4a53-a119-feff9353871f" />
+<img width="1469" height="895" alt="image" src="https://github.com/user-attachments/assets/bd1a6ffb-d65a-4869-97f2-a017b48e0ad0" />
+
+
 
 ## 📌 Status
 
